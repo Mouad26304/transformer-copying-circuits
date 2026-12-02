@@ -58,9 +58,36 @@ With four key-value pairs, uniformly guessing a presented value gives 25% expect
 
 The analysis saves per-layer attention heatmaps for one example and reports aggregate metrics across the sampled examples. Comparing depths at fixed width also changes parameter count, so depth and capacity are not fully isolated.
 
+## Preliminary results
+
+Both models were trained for 30 epochs with seed 42, width 64, four heads, four key-value pairs, 32 keys and 32 values. Training, validation and test sizes were 10,000, 2,000 and 2,000 examples, respectively. Checkpoints were selected using validation accuracy (loss as a tie-breaker). The independent attention-analysis dataset uses 1,000 examples with seed 100000.
+
+| Metric | One layer | Two layers |
+|---|---:|---:|
+| Trainable parameters | 58,816 | 108,800 |
+| Held-out test accuracy | 25.25% | 99.25% |
+| Held-out test loss | 1.7904 | 0.0327 |
+| Independent analysis accuracy | 25.50% | 99.50% |
+| In-context prediction rate (analysis) | 99.90% | 100.00% |
+| Mean correct-value logit margin (analysis) | -0.8745 | +9.0744 |
+
+The one-layer model predicts values from the context almost exclusively, yet its exact recall accuracy is near the 25% random in-context baseline. The two-layer model retrieves the correct association on nearly all held-out examples.
+
+### Attention analysis
+
+In the two-layer model, first-layer heads 1 and 3 attend strongly from each value to its preceding key (mean attention weights 0.755 and 0.776, compared with 0.019 and 0.020 for other preceding keys). In the second layer, all four heads preferentially attend from the query to the matching value: 88.35–94.30% of attention directed toward context values goes to the correct one. In the one-layer model, this share remains near 25% for every head.
+
+![One-layer attention maps](figures/attention_one_layer.svg)
+
+![Two-layer attention maps](figures/attention_two_layers.svg)
+
+Both figures visualize the same example (seed 100000, first example). Values are discretized to 16 color levels for visualization only; aggregate metrics are computed using the original attention weights. The complete aggregate head-level metrics are in [experiments/attention_metrics.csv](experiments/attention_metrics.csv).
+
+These observations are consistent with a two-stage retrieval mechanism: associating each value with its preceding key, then attending to the value associated with the query. They do not prove that the observed heads are causally necessary. The comparison uses one training seed and different parameter counts; it is not sufficient to establish that depth alone explains the difference.
+
 ## Status
 
-This is an ongoing exploratory project. Quantitative results, multi-seed comparisons and causal interventions are not yet documented here. No claim of a verified copying circuit is made.
+The default one- and two-layer training runs completed on CPU, and all eight existing unit tests passed (Python 3.13.5, PyTorch 2.10.0+cpu). This is an ongoing exploratory project. Next steps include multi-seed comparisons, capacity-matched architectures, and attention-head ablation or activation patching to test the proposed mechanism.
 
 ## Repository layout
 
