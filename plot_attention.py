@@ -1,6 +1,6 @@
 """Analyze a trained associative-recall transformer and save attention heatmaps.
 
-Run from the project root, after mounting Google Drive in Colab:
+Run from the project root after training a model:
     python plot_attention.py --num-layers 1
     python plot_attention.py --num-layers 2
 """
@@ -32,8 +32,7 @@ def main(args):
     }
 
     checkpoint_path = args.checkpoint or (
-        "/content/drive/MyDrive/transformer-copying-circuits/"
-        f"model_{args.num_layers}layers.pt"
+        Path("checkpoints") / f"model_{args.num_layers}layers.pt"
     )
     model = load_model(checkpoint_path, device, config)
 
