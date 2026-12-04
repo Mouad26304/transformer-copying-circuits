@@ -1,0 +1,820 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="697" viewBox="0 0 1040 697" role="img" aria-label="2-layer attention maps for a fixed associative recall example"><rect width="100%" height="100%" rx="12" fill="#ffffff"/><g font-family="Arial,sans-serif" fill="#22364a"><text x="24" y="34" font-size="24" font-weight="bold">2-layer Transformer | Attention patterns</text><text x="24" y="63" font-size="15">Input: K25  V35  K7  V47  K22  V54  K20  V48  Q7  |  Target: V47  |  Prediction: V47</text><text x="24" y="87" font-size="13">Rows: attending token; columns: attended token. Darker cells indicate greater attention.</text>
+<text x="24" y="121" font-size="16" font-weight="bold">Layer 1</text>
+<text x="137" y="138" text-anchor="middle" font-size="13" font-weight="bold">Head 0</text>
+<text x="42" y="167" font-size="9" text-anchor="end">K25</text>
+<rect x="47" y="153" width="19" height="19" fill="rgb(19,58,144)"/>
+<rect x="67" y="153" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="87" y="153" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="107" y="153" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="127" y="153" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="147" y="153" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="167" y="153" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="187" y="153" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="207" y="153" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="42" y="187" font-size="9" text-anchor="end">V35</text>
+<rect x="47" y="173" width="19" height="19" fill="rgb(169,185,216)"/>
+<rect x="67" y="173" width="19" height="19" fill="rgb(94,121,180)"/>
+<rect x="87" y="173" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="107" y="173" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="127" y="173" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="147" y="173" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="167" y="173" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="187" y="173" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="207" y="173" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="42" y="207" font-size="9" text-anchor="end">K7</text>
+<rect x="47" y="193" width="19" height="19" fill="rgb(184,197,223)"/>
+<rect x="67" y="193" width="19" height="19" fill="rgb(124,147,194)"/>
+<rect x="87" y="193" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="107" y="193" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="127" y="193" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="147" y="193" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="167" y="193" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="187" y="193" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="207" y="193" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="42" y="227" font-size="9" text-anchor="end">V47</text>
+<rect x="47" y="213" width="19" height="19" fill="rgb(199,210,230)"/>
+<rect x="67" y="213" width="19" height="19" fill="rgb(199,210,230)"/>
+<rect x="87" y="213" width="19" height="19" fill="rgb(199,210,230)"/>
+<rect x="107" y="213" width="19" height="19" fill="rgb(154,172,209)"/>
+<rect x="127" y="213" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="147" y="213" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="167" y="213" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="187" y="213" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="207" y="213" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="42" y="247" font-size="9" text-anchor="end">K22</text>
+<rect x="47" y="233" width="19" height="19" fill="rgb(139,159,202)"/>
+<rect x="67" y="233" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="87" y="233" width="19" height="19" fill="rgb(199,210,230)"/>
+<rect x="107" y="233" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="127" y="233" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="147" y="233" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="167" y="233" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="187" y="233" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="207" y="233" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="42" y="267" font-size="9" text-anchor="end">V54</text>
+<rect x="47" y="253" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="67" y="253" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="87" y="253" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="107" y="253" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="127" y="253" width="19" height="19" fill="rgb(199,210,230)"/>
+<rect x="147" y="253" width="19" height="19" fill="rgb(184,197,223)"/>
+<rect x="167" y="253" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="187" y="253" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="207" y="253" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="42" y="287" font-size="9" text-anchor="end">K20</text>
+<rect x="47" y="273" width="19" height="19" fill="rgb(184,197,223)"/>
+<rect x="67" y="273" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="87" y="273" width="19" height="19" fill="rgb(199,210,230)"/>
+<rect x="107" y="273" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="127" y="273" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="147" y="273" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="167" y="273" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="187" y="273" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="207" y="273" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="42" y="307" font-size="9" text-anchor="end">V48</text>
+<rect x="47" y="293" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="67" y="293" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="87" y="293" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="107" y="293" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="127" y="293" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="147" y="293" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="167" y="293" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="187" y="293" width="19" height="19" fill="rgb(124,147,194)"/>
+<rect x="207" y="293" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="42" y="327" font-size="9" text-anchor="end">Q7</text>
+<rect x="47" y="313" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="67" y="313" width="19" height="19" fill="rgb(199,210,230)"/>
+<rect x="87" y="313" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="107" y="313" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="127" y="313" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="147" y="313" width="19" height="19" fill="rgb(199,210,230)"/>
+<rect x="167" y="313" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="187" y="313" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="207" y="313" width="19" height="19" fill="rgb(229,235,245)"/>
+<text x="57" y="347" font-size="9" text-anchor="middle">K25</text>
+<text x="77" y="347" font-size="9" text-anchor="middle">V35</text>
+<text x="97" y="347" font-size="9" text-anchor="middle">K7</text>
+<text x="117" y="347" font-size="9" text-anchor="middle">V47</text>
+<text x="137" y="347" font-size="9" text-anchor="middle">K22</text>
+<text x="157" y="347" font-size="9" text-anchor="middle">V54</text>
+<text x="177" y="347" font-size="9" text-anchor="middle">K20</text>
+<text x="197" y="347" font-size="9" text-anchor="middle">V48</text>
+<text x="217" y="347" font-size="9" text-anchor="middle">Q7</text>
+<text x="388" y="138" text-anchor="middle" font-size="13" font-weight="bold">Head 1</text>
+<text x="293" y="167" font-size="9" text-anchor="end">K25</text>
+<rect x="298" y="153" width="19" height="19" fill="rgb(19,58,144)"/>
+<rect x="318" y="153" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="338" y="153" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="358" y="153" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="378" y="153" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="398" y="153" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="418" y="153" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="438" y="153" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="458" y="153" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="293" y="187" font-size="9" text-anchor="end">V35</text>
+<rect x="298" y="173" width="19" height="19" fill="rgb(49,83,158)"/>
+<rect x="318" y="173" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="338" y="173" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="358" y="173" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="378" y="173" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="398" y="173" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="418" y="173" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="438" y="173" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="458" y="173" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="293" y="207" font-size="9" text-anchor="end">K7</text>
+<rect x="298" y="193" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="318" y="193" width="19" height="19" fill="rgb(94,121,180)"/>
+<rect x="338" y="193" width="19" height="19" fill="rgb(199,210,230)"/>
+<rect x="358" y="193" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="378" y="193" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="398" y="193" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="418" y="193" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="438" y="193" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="458" y="193" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="293" y="227" font-size="9" text-anchor="end">V47</text>
+<rect x="298" y="213" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="318" y="213" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="338" y="213" width="19" height="19" fill="rgb(64,96,166)"/>
+<rect x="358" y="213" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="378" y="213" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="398" y="213" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="418" y="213" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="438" y="213" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="458" y="213" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="293" y="247" font-size="9" text-anchor="end">K22</text>
+<rect x="298" y="233" width="19" height="19" fill="rgb(184,197,223)"/>
+<rect x="318" y="233" width="19" height="19" fill="rgb(199,210,230)"/>
+<rect x="338" y="233" width="19" height="19" fill="rgb(184,197,223)"/>
+<rect x="358" y="233" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="378" y="233" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="398" y="233" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="418" y="233" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="438" y="233" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="458" y="233" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="293" y="267" font-size="9" text-anchor="end">V54</text>
+<rect x="298" y="253" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="318" y="253" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="338" y="253" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="358" y="253" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="378" y="253" width="19" height="19" fill="rgb(109,134,187)"/>
+<rect x="398" y="253" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="418" y="253" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="438" y="253" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="458" y="253" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="293" y="287" font-size="9" text-anchor="end">K20</text>
+<rect x="298" y="273" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="318" y="273" width="19" height="19" fill="rgb(199,210,230)"/>
+<rect x="338" y="273" width="19" height="19" fill="rgb(199,210,230)"/>
+<rect x="358" y="273" width="19" height="19" fill="rgb(199,210,230)"/>
+<rect x="378" y="273" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="398" y="273" width="19" height="19" fill="rgb(199,210,230)"/>
+<rect x="418" y="273" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="438" y="273" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="458" y="273" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="293" y="307" font-size="9" text-anchor="end">V48</text>
+<rect x="298" y="293" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="318" y="293" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="338" y="293" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="358" y="293" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="378" y="293" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="398" y="293" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="418" y="293" width="19" height="19" fill="rgb(124,147,194)"/>
+<rect x="438" y="293" width="19" height="19" fill="rgb(184,197,223)"/>
+<rect x="458" y="293" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="293" y="327" font-size="9" text-anchor="end">Q7</text>
+<rect x="298" y="313" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="318" y="313" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="338" y="313" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="358" y="313" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="378" y="313" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="398" y="313" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="418" y="313" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="438" y="313" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="458" y="313" width="19" height="19" fill="rgb(229,235,245)"/>
+<text x="308" y="347" font-size="9" text-anchor="middle">K25</text>
+<text x="328" y="347" font-size="9" text-anchor="middle">V35</text>
+<text x="348" y="347" font-size="9" text-anchor="middle">K7</text>
+<text x="368" y="347" font-size="9" text-anchor="middle">V47</text>
+<text x="388" y="347" font-size="9" text-anchor="middle">K22</text>
+<text x="408" y="347" font-size="9" text-anchor="middle">V54</text>
+<text x="428" y="347" font-size="9" text-anchor="middle">K20</text>
+<text x="448" y="347" font-size="9" text-anchor="middle">V48</text>
+<text x="468" y="347" font-size="9" text-anchor="middle">Q7</text>
+<text x="639" y="138" text-anchor="middle" font-size="13" font-weight="bold">Head 2</text>
+<text x="544" y="167" font-size="9" text-anchor="end">K25</text>
+<rect x="549" y="153" width="19" height="19" fill="rgb(19,58,144)"/>
+<rect x="569" y="153" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="589" y="153" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="609" y="153" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="629" y="153" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="649" y="153" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="669" y="153" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="689" y="153" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="709" y="153" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="544" y="187" font-size="9" text-anchor="end">V35</text>
+<rect x="549" y="173" width="19" height="19" fill="rgb(169,185,216)"/>
+<rect x="569" y="173" width="19" height="19" fill="rgb(94,121,180)"/>
+<rect x="589" y="173" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="609" y="173" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="629" y="173" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="649" y="173" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="669" y="173" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="689" y="173" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="709" y="173" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="544" y="207" font-size="9" text-anchor="end">K7</text>
+<rect x="549" y="193" width="19" height="19" fill="rgb(184,197,223)"/>
+<rect x="569" y="193" width="19" height="19" fill="rgb(94,121,180)"/>
+<rect x="589" y="193" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="609" y="193" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="629" y="193" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="649" y="193" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="669" y="193" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="689" y="193" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="709" y="193" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="544" y="227" font-size="9" text-anchor="end">V47</text>
+<rect x="549" y="213" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="569" y="213" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="589" y="213" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="609" y="213" width="19" height="19" fill="rgb(94,121,180)"/>
+<rect x="629" y="213" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="649" y="213" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="669" y="213" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="689" y="213" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="709" y="213" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="544" y="247" font-size="9" text-anchor="end">K22</text>
+<rect x="549" y="233" width="19" height="19" fill="rgb(184,197,223)"/>
+<rect x="569" y="233" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="589" y="233" width="19" height="19" fill="rgb(199,210,230)"/>
+<rect x="609" y="233" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="629" y="233" width="19" height="19" fill="rgb(169,185,216)"/>
+<rect x="649" y="233" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="669" y="233" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="689" y="233" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="709" y="233" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="544" y="267" font-size="9" text-anchor="end">V54</text>
+<rect x="549" y="253" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="569" y="253" width="19" height="19" fill="rgb(184,197,223)"/>
+<rect x="589" y="253" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="609" y="253" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="629" y="253" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="649" y="253" width="19" height="19" fill="rgb(154,172,209)"/>
+<rect x="669" y="253" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="689" y="253" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="709" y="253" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="544" y="287" font-size="9" text-anchor="end">K20</text>
+<rect x="549" y="273" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="569" y="273" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="589" y="273" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="609" y="273" width="19" height="19" fill="rgb(199,210,230)"/>
+<rect x="629" y="273" width="19" height="19" fill="rgb(199,210,230)"/>
+<rect x="649" y="273" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="669" y="273" width="19" height="19" fill="rgb(199,210,230)"/>
+<rect x="689" y="273" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="709" y="273" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="544" y="307" font-size="9" text-anchor="end">V48</text>
+<rect x="549" y="293" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="569" y="293" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="589" y="293" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="609" y="293" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="629" y="293" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="649" y="293" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="669" y="293" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="689" y="293" width="19" height="19" fill="rgb(109,134,187)"/>
+<rect x="709" y="293" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="544" y="327" font-size="9" text-anchor="end">Q7</text>
+<rect x="549" y="313" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="569" y="313" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="589" y="313" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="609" y="313" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="629" y="313" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="649" y="313" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="669" y="313" width="19" height="19" fill="rgb(199,210,230)"/>
+<rect x="689" y="313" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="709" y="313" width="19" height="19" fill="rgb(229,235,245)"/>
+<text x="559" y="347" font-size="9" text-anchor="middle">K25</text>
+<text x="579" y="347" font-size="9" text-anchor="middle">V35</text>
+<text x="599" y="347" font-size="9" text-anchor="middle">K7</text>
+<text x="619" y="347" font-size="9" text-anchor="middle">V47</text>
+<text x="639" y="347" font-size="9" text-anchor="middle">K22</text>
+<text x="659" y="347" font-size="9" text-anchor="middle">V54</text>
+<text x="679" y="347" font-size="9" text-anchor="middle">K20</text>
+<text x="699" y="347" font-size="9" text-anchor="middle">V48</text>
+<text x="719" y="347" font-size="9" text-anchor="middle">Q7</text>
+<text x="890" y="138" text-anchor="middle" font-size="13" font-weight="bold">Head 3</text>
+<text x="795" y="167" font-size="9" text-anchor="end">K25</text>
+<rect x="800" y="153" width="19" height="19" fill="rgb(19,58,144)"/>
+<rect x="820" y="153" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="840" y="153" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="860" y="153" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="880" y="153" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="900" y="153" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="920" y="153" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="940" y="153" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="960" y="153" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="795" y="187" font-size="9" text-anchor="end">V35</text>
+<rect x="800" y="173" width="19" height="19" fill="rgb(49,83,158)"/>
+<rect x="820" y="173" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="840" y="173" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="860" y="173" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="880" y="173" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="900" y="173" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="920" y="173" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="940" y="173" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="960" y="173" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="795" y="207" font-size="9" text-anchor="end">K7</text>
+<rect x="800" y="193" width="19" height="19" fill="rgb(139,159,202)"/>
+<rect x="820" y="193" width="19" height="19" fill="rgb(184,197,223)"/>
+<rect x="840" y="193" width="19" height="19" fill="rgb(184,197,223)"/>
+<rect x="860" y="193" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="880" y="193" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="900" y="193" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="920" y="193" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="940" y="193" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="960" y="193" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="795" y="227" font-size="9" text-anchor="end">V47</text>
+<rect x="800" y="213" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="820" y="213" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="840" y="213" width="19" height="19" fill="rgb(49,83,158)"/>
+<rect x="860" y="213" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="880" y="213" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="900" y="213" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="920" y="213" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="940" y="213" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="960" y="213" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="795" y="247" font-size="9" text-anchor="end">K22</text>
+<rect x="800" y="233" width="19" height="19" fill="rgb(169,185,216)"/>
+<rect x="820" y="233" width="19" height="19" fill="rgb(199,210,230)"/>
+<rect x="840" y="233" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="860" y="233" width="19" height="19" fill="rgb(184,197,223)"/>
+<rect x="880" y="233" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="900" y="233" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="920" y="233" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="940" y="233" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="960" y="233" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="795" y="267" font-size="9" text-anchor="end">V54</text>
+<rect x="800" y="253" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="820" y="253" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="840" y="253" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="860" y="253" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="880" y="253" width="19" height="19" fill="rgb(34,71,151)"/>
+<rect x="900" y="253" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="920" y="253" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="940" y="253" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="960" y="253" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="795" y="287" font-size="9" text-anchor="end">K20</text>
+<rect x="800" y="273" width="19" height="19" fill="rgb(199,210,230)"/>
+<rect x="820" y="273" width="19" height="19" fill="rgb(199,210,230)"/>
+<rect x="840" y="273" width="19" height="19" fill="rgb(184,197,223)"/>
+<rect x="860" y="273" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="880" y="273" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="900" y="273" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="920" y="273" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="940" y="273" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="960" y="273" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="795" y="307" font-size="9" text-anchor="end">V48</text>
+<rect x="800" y="293" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="820" y="293" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="840" y="293" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="860" y="293" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="880" y="293" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="900" y="293" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="920" y="293" width="19" height="19" fill="rgb(109,134,187)"/>
+<rect x="940" y="293" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="960" y="293" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="795" y="327" font-size="9" text-anchor="end">Q7</text>
+<rect x="800" y="313" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="820" y="313" width="19" height="19" fill="rgb(184,197,223)"/>
+<rect x="840" y="313" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="860" y="313" width="19" height="19" fill="rgb(199,210,230)"/>
+<rect x="880" y="313" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="900" y="313" width="19" height="19" fill="rgb(199,210,230)"/>
+<rect x="920" y="313" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="940" y="313" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="960" y="313" width="19" height="19" fill="rgb(229,235,245)"/>
+<text x="810" y="347" font-size="9" text-anchor="middle">K25</text>
+<text x="830" y="347" font-size="9" text-anchor="middle">V35</text>
+<text x="850" y="347" font-size="9" text-anchor="middle">K7</text>
+<text x="870" y="347" font-size="9" text-anchor="middle">V47</text>
+<text x="890" y="347" font-size="9" text-anchor="middle">K22</text>
+<text x="910" y="347" font-size="9" text-anchor="middle">V54</text>
+<text x="930" y="347" font-size="9" text-anchor="middle">K20</text>
+<text x="950" y="347" font-size="9" text-anchor="middle">V48</text>
+<text x="970" y="347" font-size="9" text-anchor="middle">Q7</text>
+<text x="24" y="381" font-size="16" font-weight="bold">Layer 2</text>
+<text x="137" y="398" text-anchor="middle" font-size="13" font-weight="bold">Head 0</text>
+<text x="42" y="427" font-size="9" text-anchor="end">K25</text>
+<rect x="47" y="413" width="19" height="19" fill="rgb(19,58,144)"/>
+<rect x="67" y="413" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="87" y="413" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="107" y="413" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="127" y="413" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="147" y="413" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="167" y="413" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="187" y="413" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="207" y="413" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="42" y="447" font-size="9" text-anchor="end">V35</text>
+<rect x="47" y="433" width="19" height="19" fill="rgb(64,96,166)"/>
+<rect x="67" y="433" width="19" height="19" fill="rgb(199,210,230)"/>
+<rect x="87" y="433" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="107" y="433" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="127" y="433" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="147" y="433" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="167" y="433" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="187" y="433" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="207" y="433" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="42" y="467" font-size="9" text-anchor="end">K7</text>
+<rect x="47" y="453" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="67" y="453" width="19" height="19" fill="rgb(124,147,194)"/>
+<rect x="87" y="453" width="19" height="19" fill="rgb(139,159,202)"/>
+<rect x="107" y="453" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="127" y="453" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="147" y="453" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="167" y="453" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="187" y="453" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="207" y="453" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="42" y="487" font-size="9" text-anchor="end">V47</text>
+<rect x="47" y="473" width="19" height="19" fill="rgb(49,83,158)"/>
+<rect x="67" y="473" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="87" y="473" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="107" y="473" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="127" y="473" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="147" y="473" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="167" y="473" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="187" y="473" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="207" y="473" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="42" y="507" font-size="9" text-anchor="end">K22</text>
+<rect x="47" y="493" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="67" y="493" width="19" height="19" fill="rgb(169,185,216)"/>
+<rect x="87" y="493" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="107" y="493" width="19" height="19" fill="rgb(154,172,209)"/>
+<rect x="127" y="493" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="147" y="493" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="167" y="493" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="187" y="493" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="207" y="493" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="42" y="527" font-size="9" text-anchor="end">V54</text>
+<rect x="47" y="513" width="19" height="19" fill="rgb(184,197,223)"/>
+<rect x="67" y="513" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="87" y="513" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="107" y="513" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="127" y="513" width="19" height="19" fill="rgb(124,147,194)"/>
+<rect x="147" y="513" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="167" y="513" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="187" y="513" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="207" y="513" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="42" y="547" font-size="9" text-anchor="end">K20</text>
+<rect x="47" y="533" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="67" y="533" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="87" y="533" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="107" y="533" width="19" height="19" fill="rgb(154,172,209)"/>
+<rect x="127" y="533" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="147" y="533" width="19" height="19" fill="rgb(139,159,202)"/>
+<rect x="167" y="533" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="187" y="533" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="207" y="533" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="42" y="567" font-size="9" text-anchor="end">V48</text>
+<rect x="47" y="553" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="67" y="553" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="87" y="553" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="107" y="553" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="127" y="553" width="19" height="19" fill="rgb(109,134,187)"/>
+<rect x="147" y="553" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="167" y="553" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="187" y="553" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="207" y="553" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="42" y="587" font-size="9" text-anchor="end">Q7</text>
+<rect x="47" y="573" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="67" y="573" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="87" y="573" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="107" y="573" width="19" height="19" fill="rgb(19,58,144)"/>
+<rect x="127" y="573" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="147" y="573" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="167" y="573" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="187" y="573" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="207" y="573" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="57" y="607" font-size="9" text-anchor="middle">K25</text>
+<text x="77" y="607" font-size="9" text-anchor="middle">V35</text>
+<text x="97" y="607" font-size="9" text-anchor="middle">K7</text>
+<text x="117" y="607" font-size="9" text-anchor="middle">V47</text>
+<text x="137" y="607" font-size="9" text-anchor="middle">K22</text>
+<text x="157" y="607" font-size="9" text-anchor="middle">V54</text>
+<text x="177" y="607" font-size="9" text-anchor="middle">K20</text>
+<text x="197" y="607" font-size="9" text-anchor="middle">V48</text>
+<text x="217" y="607" font-size="9" text-anchor="middle">Q7</text>
+<text x="388" y="398" text-anchor="middle" font-size="13" font-weight="bold">Head 1</text>
+<text x="293" y="427" font-size="9" text-anchor="end">K25</text>
+<rect x="298" y="413" width="19" height="19" fill="rgb(19,58,144)"/>
+<rect x="318" y="413" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="338" y="413" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="358" y="413" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="378" y="413" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="398" y="413" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="418" y="413" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="438" y="413" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="458" y="413" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="293" y="447" font-size="9" text-anchor="end">V35</text>
+<rect x="298" y="433" width="19" height="19" fill="rgb(49,83,158)"/>
+<rect x="318" y="433" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="338" y="433" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="358" y="433" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="378" y="433" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="398" y="433" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="418" y="433" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="438" y="433" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="458" y="433" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="293" y="467" font-size="9" text-anchor="end">K7</text>
+<rect x="298" y="453" width="19" height="19" fill="rgb(199,210,230)"/>
+<rect x="318" y="453" width="19" height="19" fill="rgb(124,147,194)"/>
+<rect x="338" y="453" width="19" height="19" fill="rgb(184,197,223)"/>
+<rect x="358" y="453" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="378" y="453" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="398" y="453" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="418" y="453" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="438" y="453" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="458" y="453" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="293" y="487" font-size="9" text-anchor="end">V47</text>
+<rect x="298" y="473" width="19" height="19" fill="rgb(169,185,216)"/>
+<rect x="318" y="473" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="338" y="473" width="19" height="19" fill="rgb(124,147,194)"/>
+<rect x="358" y="473" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="378" y="473" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="398" y="473" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="418" y="473" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="438" y="473" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="458" y="473" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="293" y="507" font-size="9" text-anchor="end">K22</text>
+<rect x="298" y="493" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="318" y="493" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="338" y="493" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="358" y="493" width="19" height="19" fill="rgb(94,121,180)"/>
+<rect x="378" y="493" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="398" y="493" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="418" y="493" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="438" y="493" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="458" y="493" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="293" y="527" font-size="9" text-anchor="end">V54</text>
+<rect x="298" y="513" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="318" y="513" width="19" height="19" fill="rgb(169,185,216)"/>
+<rect x="338" y="513" width="19" height="19" fill="rgb(199,210,230)"/>
+<rect x="358" y="513" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="378" y="513" width="19" height="19" fill="rgb(184,197,223)"/>
+<rect x="398" y="513" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="418" y="513" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="438" y="513" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="458" y="513" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="293" y="547" font-size="9" text-anchor="end">K20</text>
+<rect x="298" y="533" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="318" y="533" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="338" y="533" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="358" y="533" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="378" y="533" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="398" y="533" width="19" height="19" fill="rgb(49,83,158)"/>
+<rect x="418" y="533" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="438" y="533" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="458" y="533" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="293" y="567" font-size="9" text-anchor="end">V48</text>
+<rect x="298" y="553" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="318" y="553" width="19" height="19" fill="rgb(199,210,230)"/>
+<rect x="338" y="553" width="19" height="19" fill="rgb(154,172,209)"/>
+<rect x="358" y="553" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="378" y="553" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="398" y="553" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="418" y="553" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="438" y="553" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="458" y="553" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="293" y="587" font-size="9" text-anchor="end">Q7</text>
+<rect x="298" y="573" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="318" y="573" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="338" y="573" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="358" y="573" width="19" height="19" fill="rgb(19,58,144)"/>
+<rect x="378" y="573" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="398" y="573" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="418" y="573" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="438" y="573" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="458" y="573" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="308" y="607" font-size="9" text-anchor="middle">K25</text>
+<text x="328" y="607" font-size="9" text-anchor="middle">V35</text>
+<text x="348" y="607" font-size="9" text-anchor="middle">K7</text>
+<text x="368" y="607" font-size="9" text-anchor="middle">V47</text>
+<text x="388" y="607" font-size="9" text-anchor="middle">K22</text>
+<text x="408" y="607" font-size="9" text-anchor="middle">V54</text>
+<text x="428" y="607" font-size="9" text-anchor="middle">K20</text>
+<text x="448" y="607" font-size="9" text-anchor="middle">V48</text>
+<text x="468" y="607" font-size="9" text-anchor="middle">Q7</text>
+<text x="639" y="398" text-anchor="middle" font-size="13" font-weight="bold">Head 2</text>
+<text x="544" y="427" font-size="9" text-anchor="end">K25</text>
+<rect x="549" y="413" width="19" height="19" fill="rgb(19,58,144)"/>
+<rect x="569" y="413" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="589" y="413" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="609" y="413" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="629" y="413" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="649" y="413" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="669" y="413" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="689" y="413" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="709" y="413" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="544" y="447" font-size="9" text-anchor="end">V35</text>
+<rect x="549" y="433" width="19" height="19" fill="rgb(49,83,158)"/>
+<rect x="569" y="433" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="589" y="433" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="609" y="433" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="629" y="433" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="649" y="433" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="669" y="433" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="689" y="433" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="709" y="433" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="544" y="467" font-size="9" text-anchor="end">K7</text>
+<rect x="549" y="453" width="19" height="19" fill="rgb(199,210,230)"/>
+<rect x="569" y="453" width="19" height="19" fill="rgb(154,172,209)"/>
+<rect x="589" y="453" width="19" height="19" fill="rgb(154,172,209)"/>
+<rect x="609" y="453" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="629" y="453" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="649" y="453" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="669" y="453" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="689" y="453" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="709" y="453" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="544" y="487" font-size="9" text-anchor="end">V47</text>
+<rect x="549" y="473" width="19" height="19" fill="rgb(64,96,166)"/>
+<rect x="569" y="473" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="589" y="473" width="19" height="19" fill="rgb(199,210,230)"/>
+<rect x="609" y="473" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="629" y="473" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="649" y="473" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="669" y="473" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="689" y="473" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="709" y="473" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="544" y="507" font-size="9" text-anchor="end">K22</text>
+<rect x="549" y="493" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="569" y="493" width="19" height="19" fill="rgb(199,210,230)"/>
+<rect x="589" y="493" width="19" height="19" fill="rgb(184,197,223)"/>
+<rect x="609" y="493" width="19" height="19" fill="rgb(184,197,223)"/>
+<rect x="629" y="493" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="649" y="493" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="669" y="493" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="689" y="493" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="709" y="493" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="544" y="527" font-size="9" text-anchor="end">V54</text>
+<rect x="549" y="513" width="19" height="19" fill="rgb(169,185,216)"/>
+<rect x="569" y="513" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="589" y="513" width="19" height="19" fill="rgb(199,210,230)"/>
+<rect x="609" y="513" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="629" y="513" width="19" height="19" fill="rgb(184,197,223)"/>
+<rect x="649" y="513" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="669" y="513" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="689" y="513" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="709" y="513" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="544" y="547" font-size="9" text-anchor="end">K20</text>
+<rect x="549" y="533" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="569" y="533" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="589" y="533" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="609" y="533" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="629" y="533" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="649" y="533" width="19" height="19" fill="rgb(34,71,151)"/>
+<rect x="669" y="533" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="689" y="533" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="709" y="533" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="544" y="567" font-size="9" text-anchor="end">V48</text>
+<rect x="549" y="553" width="19" height="19" fill="rgb(154,172,209)"/>
+<rect x="569" y="553" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="589" y="553" width="19" height="19" fill="rgb(199,210,230)"/>
+<rect x="609" y="553" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="629" y="553" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="649" y="553" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="669" y="553" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="689" y="553" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="709" y="553" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="544" y="587" font-size="9" text-anchor="end">Q7</text>
+<rect x="549" y="573" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="569" y="573" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="589" y="573" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="609" y="573" width="19" height="19" fill="rgb(19,58,144)"/>
+<rect x="629" y="573" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="649" y="573" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="669" y="573" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="689" y="573" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="709" y="573" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="559" y="607" font-size="9" text-anchor="middle">K25</text>
+<text x="579" y="607" font-size="9" text-anchor="middle">V35</text>
+<text x="599" y="607" font-size="9" text-anchor="middle">K7</text>
+<text x="619" y="607" font-size="9" text-anchor="middle">V47</text>
+<text x="639" y="607" font-size="9" text-anchor="middle">K22</text>
+<text x="659" y="607" font-size="9" text-anchor="middle">V54</text>
+<text x="679" y="607" font-size="9" text-anchor="middle">K20</text>
+<text x="699" y="607" font-size="9" text-anchor="middle">V48</text>
+<text x="719" y="607" font-size="9" text-anchor="middle">Q7</text>
+<text x="890" y="398" text-anchor="middle" font-size="13" font-weight="bold">Head 3</text>
+<text x="795" y="427" font-size="9" text-anchor="end">K25</text>
+<rect x="800" y="413" width="19" height="19" fill="rgb(19,58,144)"/>
+<rect x="820" y="413" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="840" y="413" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="860" y="413" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="880" y="413" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="900" y="413" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="920" y="413" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="940" y="413" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="960" y="413" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="795" y="447" font-size="9" text-anchor="end">V35</text>
+<rect x="800" y="433" width="19" height="19" fill="rgb(64,96,166)"/>
+<rect x="820" y="433" width="19" height="19" fill="rgb(199,210,230)"/>
+<rect x="840" y="433" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="860" y="433" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="880" y="433" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="900" y="433" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="920" y="433" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="940" y="433" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="960" y="433" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="795" y="467" font-size="9" text-anchor="end">K7</text>
+<rect x="800" y="453" width="19" height="19" fill="rgb(154,172,209)"/>
+<rect x="820" y="453" width="19" height="19" fill="rgb(169,185,216)"/>
+<rect x="840" y="453" width="19" height="19" fill="rgb(184,197,223)"/>
+<rect x="860" y="453" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="880" y="453" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="900" y="453" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="920" y="453" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="940" y="453" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="960" y="453" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="795" y="487" font-size="9" text-anchor="end">V47</text>
+<rect x="800" y="473" width="19" height="19" fill="rgb(109,134,187)"/>
+<rect x="820" y="473" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="840" y="473" width="19" height="19" fill="rgb(184,197,223)"/>
+<rect x="860" y="473" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="880" y="473" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="900" y="473" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="920" y="473" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="940" y="473" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="960" y="473" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="795" y="507" font-size="9" text-anchor="end">K22</text>
+<rect x="800" y="493" width="19" height="19" fill="rgb(199,210,230)"/>
+<rect x="820" y="493" width="19" height="19" fill="rgb(169,185,216)"/>
+<rect x="840" y="493" width="19" height="19" fill="rgb(184,197,223)"/>
+<rect x="860" y="493" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="880" y="493" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="900" y="493" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="920" y="493" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="940" y="493" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="960" y="493" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="795" y="527" font-size="9" text-anchor="end">V54</text>
+<rect x="800" y="513" width="19" height="19" fill="rgb(154,172,209)"/>
+<rect x="820" y="513" width="19" height="19" fill="rgb(199,210,230)"/>
+<rect x="840" y="513" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="860" y="513" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="880" y="513" width="19" height="19" fill="rgb(199,210,230)"/>
+<rect x="900" y="513" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="920" y="513" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="940" y="513" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="960" y="513" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="795" y="547" font-size="9" text-anchor="end">K20</text>
+<rect x="800" y="533" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="820" y="533" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="840" y="533" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="860" y="533" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="880" y="533" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="900" y="533" width="19" height="19" fill="rgb(49,83,158)"/>
+<rect x="920" y="533" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="940" y="533" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="960" y="533" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="795" y="567" font-size="9" text-anchor="end">V48</text>
+<rect x="800" y="553" width="19" height="19" fill="rgb(184,197,223)"/>
+<rect x="820" y="553" width="19" height="19" fill="rgb(229,235,245)"/>
+<rect x="840" y="553" width="19" height="19" fill="rgb(154,172,209)"/>
+<rect x="860" y="553" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="880" y="553" width="19" height="19" fill="rgb(214,223,238)"/>
+<rect x="900" y="553" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="920" y="553" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="940" y="553" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="960" y="553" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="795" y="587" font-size="9" text-anchor="end">Q7</text>
+<rect x="800" y="573" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="820" y="573" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="840" y="573" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="860" y="573" width="19" height="19" fill="rgb(19,58,144)"/>
+<rect x="880" y="573" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="900" y="573" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="920" y="573" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="940" y="573" width="19" height="19" fill="rgb(244,248,252)"/>
+<rect x="960" y="573" width="19" height="19" fill="rgb(244,248,252)"/>
+<text x="810" y="607" font-size="9" text-anchor="middle">K25</text>
+<text x="830" y="607" font-size="9" text-anchor="middle">V35</text>
+<text x="850" y="607" font-size="9" text-anchor="middle">K7</text>
+<text x="870" y="607" font-size="9" text-anchor="middle">V47</text>
+<text x="890" y="607" font-size="9" text-anchor="middle">K22</text>
+<text x="910" y="607" font-size="9" text-anchor="middle">V54</text>
+<text x="930" y="607" font-size="9" text-anchor="middle">K20</text>
+<text x="950" y="607" font-size="9" text-anchor="middle">V48</text>
+<text x="970" y="607" font-size="9" text-anchor="middle">Q7</text>
+<rect x="360" y="663" width="20" height="12" fill="rgb(244,248,252)"/>
+<rect x="380" y="663" width="20" height="12" fill="rgb(229,235,245)"/>
+<rect x="400" y="663" width="20" height="12" fill="rgb(214,223,238)"/>
+<rect x="420" y="663" width="20" height="12" fill="rgb(199,210,230)"/>
+<rect x="440" y="663" width="20" height="12" fill="rgb(184,197,223)"/>
+<rect x="460" y="663" width="20" height="12" fill="rgb(169,185,216)"/>
+<rect x="480" y="663" width="20" height="12" fill="rgb(154,172,209)"/>
+<rect x="500" y="663" width="20" height="12" fill="rgb(139,159,202)"/>
+<rect x="520" y="663" width="20" height="12" fill="rgb(124,147,194)"/>
+<rect x="540" y="663" width="20" height="12" fill="rgb(109,134,187)"/>
+<rect x="560" y="663" width="20" height="12" fill="rgb(94,121,180)"/>
+<rect x="580" y="663" width="20" height="12" fill="rgb(79,109,173)"/>
+<rect x="600" y="663" width="20" height="12" fill="rgb(64,96,166)"/>
+<rect x="620" y="663" width="20" height="12" fill="rgb(49,83,158)"/>
+<rect x="640" y="663" width="20" height="12" fill="rgb(34,71,151)"/>
+<rect x="660" y="663" width="20" height="12" fill="rgb(19,58,144)"/>
+<text x="350" y="673" text-anchor="end" font-size="12">0</text><text x="690" y="673" font-size="12">1</text><text x="520" y="690" text-anchor="middle" font-size="11">Attention weight (16-level visualization)</text></g></svg>

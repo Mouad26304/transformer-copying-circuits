@@ -1,4 +1,3 @@
-
 import argparse
 import random
 
@@ -9,11 +8,7 @@ from torch.utils.data import DataLoader
 
 from src.data import AssociativeRecallDataset
 from src.model import AssociativeRecallTransformer
-import os
-
-save_dir = "/content/drive/MyDrive/transformer-copying-circuits"
-os.makedirs(save_dir, exist_ok=True)
-
+from pathlib import Path
 
 
 def set_seed(seed):
@@ -62,8 +57,13 @@ def run_epoch(model, loader, device, optimizer=None):
 
 
 def main(args):
-    best_test_acc = 0.0
-    best_test_loss = float("inf")
+    if min(args.n_train, args.n_val, args.n_test, args.epochs, args.batch_size) <= 0:
+        raise ValueError("Dataset sizes, epochs and batch size must be positive.")
+    best_val_acc = -1.0
+    best_val_loss = float("inf")
+    save_dir = Path(args.output_dir)
+    save_dir.mkdir(parents=True, exist_ok=True)
+    checkpoint_path = save_dir / f"model_{args.num_layers}layers.pt"
     set_seed(args.seed)
 
     device = torch.device(
@@ -82,17 +82,26 @@ def main(args):
         seed=args.seed,
     )
 
-    test_dataset = AssociativeRecallDataset(
-        n_examples=args.n_test,
+    val_dataset = AssociativeRecallDataset(
+        n_examples=args.n_val,
         n_keys=args.n_keys,
         n_values=args.n_values,
         n_pairs=args.n_pairs,
         seed=args.seed + args.n_train,
     )
 
+    test_dataset = AssociativeRecallDataset(
+        n_examples=args.n_test,
+        n_keys=args.n_keys,
+        n_values=args.n_values,
+        n_pairs=args.n_pairs,
+        seed=args.seed + args.n_train + args.n_val,
+    )
+
     train_loader = DataLoader(
         train_dataset, batch_size=args.batch_size, shuffle=True
     )
+    val_loader = DataLoader(val_dataset, batch_size=args.batch_size)
     test_loader = DataLoader(
         test_dataset, batch_size=args.batch_size
     )
@@ -112,37 +121,31 @@ def main(args):
     print(f"Number of parameters: {sum(p.numel() for p in model.parameters()):,}")
 
     for epoch in range(1, args.epochs + 1):
-        train_loss_before, train_acc_before = run_epoch(
-            model, train_loader, device, optimizer
-        )
-        train_loss, train_acc = run_epoch(
-                    model, train_loader, device
-                )
-        test_loss, test_acc = run_epoch(
-            model, test_loader, device
-        )
-        if (
-            test_acc > best_test_acc
-            or (
-                test_acc == best_test_acc
-                and test_loss < best_test_loss
-            )
+        run_epoch(model, train_loader, device, optimizer)
+        train_loss, train_acc = run_epoch(model, train_loader, device)
+        val_loss, val_acc = run_epoch(model, val_loader, device)
+        if val_acc > best_val_acc or (
+            val_acc == best_val_acc and val_loss < best_val_loss
         ):
-            best_test_acc = test_acc
-            best_test_loss = test_loss
+            best_val_acc = val_acc
+            best_val_loss = val_loss
+            torch.save(model.state_dict(), checkpoint_path)
+            print(f"Saved model to {checkpoint_path}")
 
-            path = f"{save_dir}/model_{args.num_layers}layers.pt"
-
-            torch.save(model.state_dict(), path)
-
-            print(f"Saved model to {path}")
         print(
             f"Epoch {epoch:03d} | "
             f"train loss {train_loss:.4f} | "
             f"train acc {train_acc:.2%} | "
-            f"test loss {test_loss:.4f} | "
-            f"test acc {test_acc:.2%}"
+            f"val loss {val_loss:.4f} | "
+            f"val acc {val_acc:.2%}"
         )
+
+    # Evaluate the held-out test set only after checkpoint selection.
+    model.load_state_dict(
+        torch.load(checkpoint_path, map_location=device, weights_only=True)
+    )
+    test_loss, test_acc = run_epoch(model, test_loader, device)
+    print(f"Final test loss {test_loss:.4f} | test acc {test_acc:.2%}")
 
 
 if __name__ == "__main__":
@@ -156,7 +159,9 @@ if __name__ == "__main__":
     parser.add_argument("--n-values", type=int, default=32)
     parser.add_argument("--n-pairs", type=int, default=4)
     parser.add_argument("--n-train", type=int, default=10000)
+    parser.add_argument("--n-val", type=int, default=2000)
     parser.add_argument("--n-test", type=int, default=2000)
+    parser.add_argument("--output-dir", default="checkpoints")
     parser.add_argument("--batch-size", type=int, default=128)
     parser.add_argument("--epochs", type=int, default=30)
     parser.add_argument("--lr", type=float, default=1e-3)

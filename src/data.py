@@ -41,11 +41,6 @@ class AssociativeRecallDataset(Dataset):
             self.n_values, generator=g
         )[:self.n_pairs] + self.n_keys
 
-        # Shuffle the key-value associations together.# actually no need to
-        #order = torch.randperm(self.n_pairs, generator=g)
-        #keys = keys[order]
-        #values = values[order]
-
         # Select one key to query.
         query_idx = torch.randint(
             self.n_pairs, (1,), generator=g
