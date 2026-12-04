@@ -85,9 +85,61 @@ Both figures visualize the same example (seed 100000, first example). Values are
 
 These observations are consistent with a two-stage retrieval mechanism: associating each value with its preceding key, then attending to the value associated with the query. They do not prove that the observed heads are causally necessary. The comparison uses one training seed and different parameter counts; it is not sufficient to establish that depth alone explains the difference.
 
+## Causal intervention experiments
+
+To test the proposed circuit, we retrained the two-layer model with the default training configuration (seed 42, 30 epochs). The deterministic examples were cached locally for speed; the model and dataset files matched the repository Git blob hashes. The retrained model reached 99.25% test accuracy (loss 0.032727). Interventions use 2,000 additional examples (seed 200000), PyTorch 2.10.0+cpu.
+
+```bash
+python train.py --num-layers 2 --seed 42
+python analyze_circuit.py --n-examples 2000 --seed 200000
+```
+
+All layer/head indices below are zero-based. Head ablation zeros the head's weighted value output before the shared output projection, preserving its bias.
+
+| Ablation | Recall accuracy |
+|---|---:|
+| Clean baseline | 99.20% |
+| L0H1 | 84.45% |
+| L0H3 | 88.15% |
+| L0H1 + L0H3 | 30.10% |
+| L0H0 + L0H2 (control) | 93.85% |
+| All L0 heads | 20.25% |
+| All L1 heads | 16.40% |
+
+To localize the transferred information, we swap the queried key with the next key cyclically while preserving all values and the query. The correct answer therefore changes. The model predicts the new correct answer on 99.40% of the swapped examples. We then transplant activations from the original run into the swapped run. Accuracy below is measured against the **original** answer.
+
+| Patching intervention | Original-target accuracy |
+|---|---:|
+| Swapped, no patch | 0.10% |
+| L0 residual at key positions | 0.10% |
+| L0 residual at query position | 0.15% |
+| L0 residual at value positions | 99.10% |
+| L0H1 at value positions | 40.75% |
+| L0H3 at value positions | 29.20% |
+| L0H1 + L0H3 at value positions | 98.95% |
+| L0H0 + L0H2 at value positions | 0.25% |
+| L1 projected keys at value positions | 98.85% |
+| L1 projected values at value positions | 0.50% |
+| L1 projected keys and values at value positions | 99.10% |
+
+As a sanity check, transplanting all L0 residual positions reproduces the original logits within numerical tolerance. The selective rescue suggests that L0H1 and L0H3 transmit association information at value positions, and that L1 uses this information mainly in its key projections to route attention. Since value identities are unchanged in the counterfactual, restoring only the L1 value projections is not expected to restore the original association.
+
+For each L1 head we additionally measure the mean scaled QK score difference between the original matched value position and the swapped alternative, and the direct logit-margin contribution of its weighted value output through the output projection and unembedding.
+
+| L1 head | QK score margin | Direct OV logit margin |
+|---|---:|---:|
+| 0 | 7.208 | 1.246 |
+| 1 | 9.160 | 1.907 |
+| 2 | 7.414 | 1.280 |
+| 3 | 9.045 | 1.414 |
+
+These results support a two-stage, induction-like circuit: first-layer heads transmit key information to value positions, and second-layer heads route attention to the matching value and contribute positively to its logit. Direct OV attribution excludes downstream MLP mediation. The ablations can introduce off-distribution activations; the counterfactual patches provide complementary causal evidence. We have not isolated every individual path, proved that the heads encode only key identity, or established generalization of the circuit across training seeds. Head indices may change after retraining.
+
+Full rounded metrics: [interventions](experiments/circuit_interventions.csv) and [QK/OV diagnostics](experiments/circuit_qk_ov.csv).
+
 ## Status
 
-The default one- and two-layer training runs completed on CPU, and all eight existing unit tests passed (Python 3.13.5, PyTorch 2.10.0+cpu). This is an ongoing exploratory project. Next steps include multi-seed comparisons, capacity-matched architectures, and attention-head ablation or activation patching to test the proposed mechanism.
+The default one- and two-layer training runs completed on CPU, and all eight existing unit tests passed (Python 3.13.5, PyTorch 2.10.0+cpu). This is an ongoing exploratory project. Initial head ablation and activation patching are now documented above. Next steps include multi-seed comparisons, capacity-matched architectures, path-specific interventions, and stronger OV tests with value swaps.
 
 ## Repository layout
 
@@ -96,4 +148,5 @@ The default one- and two-layer training runs completed on CPU, and all eight exi
 - `src/utils.py`: checkpoint loading, metrics and attention visualization.
 - `train.py`: training and held-out evaluation.
 - `plot_attention.py`: analysis and visualization.
+- `analyze_circuit.py`: ablation, counterfactual patching and QK/OV diagnostics.
 - `tests/`: tests for data generation, model shapes, causality and gradient flow.
